@@ -1,0 +1,66 @@
+/* One small stylesheet for every page: warm paper, readable text, no web fonts or scripts. */
+:root {
+  --paper: #fbf6ec;
+  --ink: #3b2f25;
+  --muted: #7a6a5a;
+  --accent: #b5562f;
+  --rule: #e6dccb;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+main, header, footer {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+header {
+  padding-top: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+header a.studio {
+  color: var(--ink);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+}
+
+nav a { margin-left: 1rem; }
+
+h1 { font-size: 2rem; line-height: 1.2; margin: 2rem 0 0.5rem; }
+h2 { font-size: 1.3rem; margin: 2rem 0 0.5rem; }
+h3 { font-size: 1.05rem; margin: 1.5rem 0 0.25rem; }
+
+a { color: var(--accent); }
+
+.muted { color: var(--muted); }
+
+.summary {
+  background: #fff;
+  border: 1px solid var(--rule);
+  border-radius: 0.5rem;
+  padding: 0.75rem 1.25rem;
+}
+
+table { border-collapse: collapse; width: 100%; margin: 0.5rem 0; }
+th, td { border: 1px solid var(--rule); padding: 0.4rem 0.6rem; text-align: left; vertical-align: top; }
+th { background: #fff; }
+
+footer {
+  margin-top: 3rem;
+  padding-top: 1rem;
+  padding-bottom: 2rem;
+  border-top: 1px solid var(--rule);
+  font-size: 0.9rem;
+  color: var(--muted);
+}
